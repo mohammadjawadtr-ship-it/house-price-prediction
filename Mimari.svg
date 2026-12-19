@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280">
+<rect width="880" height="280" rx="18" fill="#102d42"/>
+<g fill="white" font-family="Arial" text-anchor="middle" font-size="19">
+<text x="440" y="42" fill="#7de5cd">TEK MAKİNE • VERİ AKIŞI</text>
+<text x="440" y="90">houses.csv → aktar.py → PostgreSQL / houses</text>
+<text x="440" y="135">houses → SQL sorgusu → Eğitim ve test → house_model.pkl</text>
+<text x="440" y="180">Model + test konutları → save_predictions.py → PostgreSQL / predictions</text>
+<text x="440" y="225">Tablolar + model → Streamlit ↔ Tarayıcı</text>
+<text x="440" y="257" font-size="15" fill="#7de5cd">PostgreSQL üzerinden TCP • Tarayıcı üzerinden HTTP ve WebSocket</text>
+</g></svg>
